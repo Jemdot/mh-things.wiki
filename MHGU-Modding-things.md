@@ -1,1 +1,0 @@
-Just somewhere to store some documentation on MHGU modding to make things a bit easier. 
