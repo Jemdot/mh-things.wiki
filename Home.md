@@ -1,1 +1,1 @@
-Welcome to the MHGUmod wiki!
+Random documentation for MHGU modding things.
