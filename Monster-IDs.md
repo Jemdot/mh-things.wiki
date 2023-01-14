@@ -11,7 +11,7 @@ em003_00 | Khezu|4500
 em004_00 | Basarios
 em005_00 | Gravios|4400
 em007_00 | Diablos | 4500
-em007_04 | Bloodbath Diablos
+em007_04 | Bloodbath Diablos|5800
 em008_00 | Yian Kut-Ku | 3800
 em009_00 | Gypceros | 3900
 em010_00 | Plesioth |4000
