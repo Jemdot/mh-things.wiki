@@ -49,6 +49,8 @@
 * Final product should look like this: 
 * ![image](https://github.com/Jemdot/MHGU-Data/assets/122663239/678ec1e5-9037-467e-bdb0-70538bb84a9c)
 * That's it, you should be able to boot up the game now and see the changes. Sometimes they won't appear on character select screen, so make sure to load into the game fully. 
+* ![image](https://github.com/Jemdot/MHGU-Data/assets/122663239/51d34c5f-3e56-44e2-8d07-d4dae8c52c21)
+
 
 
 
