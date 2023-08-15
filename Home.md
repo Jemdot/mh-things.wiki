@@ -1,1 +1,1 @@
-Welcome to the MHGUmod wiki!
+hi
