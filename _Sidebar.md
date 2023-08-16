@@ -1,8 +1,7 @@
-# General
-* [Weapon IDs](https://github.com/Jemdot/MHGU-Data/wiki/Weapon-IDs)
 
 # MHGU
 * [Weapon Transmog](https://github.com/Jemdot/MHGU-Data/wiki/MHGU-Weapon-Transmog)
+* [Weapon IDs](https://github.com/Jemdot/MHGU-Data/wiki/Weapon-IDs)
 * [Monster IDs](https://github.com/Jemdot/MHGU-Data/wiki/Monster-IDs)
 * [Quest IDs](https://github.com/Jemdot/MHGU-Data/wiki/Quest-IDs)
 
