@@ -8,5 +8,7 @@
 # MH4U
 * [Weapon & Armour Transmog](https://github.com/Jemdot/MHGU-Data/wiki/MH4U-Weapon-Armour-Transmog)
 
+# MH3U
+* [Weapon & Armour Transmog](
 # Other
 * [File Extensions](https://github.com/Jemdot/MHGU-Data/wiki/File-Extensions)
