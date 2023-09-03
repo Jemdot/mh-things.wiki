@@ -7,11 +7,12 @@
 # MH4U
 * [Weapon Transmog](https://github.com/Jemdot/MHGU-Data/wiki/MH4U-Weapon-Armour-Transmog)
 * [Armour Transmog](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-Transmog)
-* [Head Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Head))
-* [Chest Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Chest))
-* [Arm Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Arms))
-* [Waist Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Waist))
-* [Leg Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Legs))
+* Armour ID Lists
+   * [Head Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Head))
+   * [Chest Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Chest))
+   * [Arm Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Arms))
+   * [Waist Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Waist))
+   * [Leg Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Legs))
 
 # MH3U
 * [Weapon & Armour Transmog](https://github.com/Jemdot/mh-things/wiki/MH3U-Weapon-Armour-Transmog)
