@@ -1,4 +1,4 @@
-|ID|Weapon|
+|ID|Internal|Weapon|
 |-|-|-|
 00||Greatsword
 01||Sword and Shield
