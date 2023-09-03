@@ -12,6 +12,6 @@
 10||Bow
 11||Dual Blades
 12||Hunting Horn
-13||Insect Glaive
+13|rod|Insect Glaive
 14||Charge Blade
 15||Prowler 
