@@ -1,6 +1,6 @@
 |ID|Internal|Weapon|
 |-|-|-|
-00||Greatsword
+00|two|Greatsword
 01||Sword and Shield
 02||Hammer
 03||Lance
