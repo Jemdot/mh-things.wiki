@@ -2,7 +2,7 @@
 use control+F to search
 
 
-### Waist
+### Legs
 
 Armour | ID | M Model | F Model
 -- | -- | -- | --
