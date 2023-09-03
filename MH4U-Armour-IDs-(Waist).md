@@ -960,6 +960,3 @@ Damascus Coat | 953 | m\pl528 | f\pl528
 DUMMY | 954 | m\pl000 | f\pl000
 DUMMY | 955 | m\pl000 | f\pl000
 
-<!--EndFragment-->
-</body>
-</html>
