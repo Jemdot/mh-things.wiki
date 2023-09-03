@@ -28,7 +28,7 @@
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/67072f15-bd8c-436e-965e-4871e26dd77f)  
 * Now to add it to the game, open your mods directory for the game from citra.   
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/b7425fde-9fe8-408a-b3d3-f220ab4528e2)  
-* And add the file in the same structure as the game files, like so.  
+* And add the file in the same structure as the game files, inside a folder named data, like so.  
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/60b3e0cd-8c72-40cd-83c0-b42e05397f49)  
 * This works with custom textures, so no need to worry if you're using any upscales or retextures. 
 * Launch game and the changes should be visible. 
