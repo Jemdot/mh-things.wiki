@@ -13,5 +13,5 @@
 11|sou|Dual Blades
 12|hue|Hunting Horn
 13|rod|Insect Glaive
-14||Charge Blade
+14|gaxe|Charge Blade
 15||Prowler 
