@@ -1,10 +1,7 @@
 
-  
-please end me
-
 |-|-|-|
-Derring Headgear | 1 | m\pl142 | f\pl142
-Derring Helm S | 2 | m\pl142 | f\pl142
+|Derring Headgear | 1 | m\pl142 | f\pl142|
+|Derring Helm S | 2 | m\pl142 | f\pl142|
 Derring Cap S | 3 | m\pl142 | f\pl142
 Leather Headgear | 4 | m\pl001 | f\pl001
 Leather Helm S | 5 | m\pl001 | f\pl001
