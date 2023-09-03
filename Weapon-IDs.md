@@ -6,7 +6,7 @@
 03|Lance
 04|HBG
 06|LBG
-07|Longsword
+07|swo|Longsword
 08|Switch Axe
 09|Gunlance
 10|Bow
