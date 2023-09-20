@@ -5,7 +5,7 @@
 * [Quest IDs](https://github.com/Jemdot/MHGU-Data/wiki/Quest-IDs)
 
 # MH4U
-* [Weapon Transmog](https://github.com/Jemdot/mh-things/wiki/MH4U-Weapon-Armour-Transmog)
+* [Weapon/Armour Transmog](https://github.com/Jemdot/mh-things/wiki/MH4U-Weapon-Armour-Transmog)
 * Armour ID Lists
    * [Head Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Head))
    * [Chest Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH4U-Armour-IDs-(Chest))
