@@ -7,7 +7,7 @@
 * Once you have the ID noted for both the base gear piece and the one you want to mog it to, we need to navigate to the proper folder to find the gear piece in our game dump. 
 * Weapon files will be in \dump\romfs\00040000000AE400\arc\weapon\mod\wXX. Weapon type ID can be found here. 
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/e42c863c-b755-4d76-879b-c4019b02bca8) 
-* Armour files will be in \dump\romfs\00040000000AE400\arc\player\mod\, f or m depending on gender, then the folders will contain all the gear of a set by ID. 
+* Armour files will be in \dump\romfs\00040000000AE400\arc\player\mod\, f or m depending on gender, then the folders will contain all the gear of a set by ID.   
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/39b7afb2-d315-4dcb-8c5d-d3ddd4f0c52a)  
 
 * We need to find the file for the gear piece we want to use as the transmog. 
