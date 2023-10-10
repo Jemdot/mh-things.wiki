@@ -66,6 +66,61 @@ ID | Weapon
 ### Sword and Shield
 
 ### Hammer
+ID | Weapon
+--- | ---
+w02_01 | Iron Hammer
+w02_02 | War Hammer
+w02_03 | Iron Striker
+w02_04 | Bone Hammer
+w02_05 | Bone Bludgeon
+w02_06 | Ludroth Bone Mace (Small Ludroth)
+w02_07 | Numbingbird (Gobul)
+w02_08 | Red Bludgeon (Rathalos)
+w02_09 | Vortex Hammer (Lagiacrus)
+w02_010 | Brazenclout (Uragaan)
+w02_011 | Carapace Hammer (Barroth)
+w02_012 | Devil's Due (Deviljho)
+w02_013 | Fang Hammer "Echo" (Jhen Mohran)
+w02_014 | Plume Flint (Qurupeco)
+w02_015 | Gaiasp
+w02_016 | High Vortex Hammer (Lagiacrus 2)
+w02_017 | Rusted Hammer
+w02_018 | Breath Core Hammer
+w02_019 | Pulsating Core
+w02_020 | Alatreon Hammer
+w02_021 | Ludroth Splashhammer (Royal Ludroth)
+w02_022 | Gun Hammer
+w02_023 | Hidden Breaker (Nargacuga)
+w02_024 | Bull Hammer (Bullfango)
+w02_025 | Usurper's Thunder (Zinogre)
+w02_026 | Jupiter's Sphere (Duramboros)
+w02_027 | Binding Bludgeon (Volvidon)
+w02_028 | Peco Lectro (Crimson Qurupeco)
+w02_029 | Ice Crusher (Jade Barroth)
+w02_030 | Meltroknuckle (Steel Uragaan)
+w02_031 | Virnar Breaker (Green Nargacuga)
+w02_032 | Leonid Starcrusher (Silver Rathalos)
+w02_033 | Frozen Core 
+w02_034 | Dios Tailhammer (Brachydios)
+w02_035 | Meggido Core (Dire Miralis) 
+w02_036 | Plesioth Head (Plesioth) 
+w02_037 | Portsmark
+w02_038 | Archambra Fellmace (G-Rank Duramboros)
+w02_039 | Nether Warhammer (Abyssal Lagiacrus)
+w02_040 | Lagio Voltega (Ivory Lagiacrus)
+w02_041 | Barroth Martello (High Rank Barroth)
+w02_042 | Verde Plesioth Head (Green Plesioth)
+w02_043 | Huracan Blueblaze (Azure Rathalos) 
+w02_044 | Demolition Hammer (G-Rank Brachydios)
+w02_045 | Plegia Bocciolo (High Rank Gobul)
+w02_046 | Brimsten Drakemaw (Stygian Zinogre)
+w02_047 | Bewitched Venodroth (Purple Ludroth)
+w02_048 | Barroth Viseberg (G-Rank Jade Barroth)
+w02_049 | Anvil Hammer
+w02_050 | Lobstrosity 
+w02_051 | Demon Visage (JP Event)
+w02_052 | Crazy Diamond (JP Event)
+w02_0100 | Majestic Scepter 
 
 ### Lance
 
