@@ -65,7 +65,66 @@ ID | Weapon
 
 ### Sword and Shield
 
+ID | Weapon
+--- | --- 
+001 | Hunters Knife
+002 | Hunters Dagger
+003 | Jaggi / Soldiers Dagger 
+004 | Jaggi 2 / Hydra Knife
+005 | Bone Kris
+006 | Ludroths Nail
+007 | Qurupeco (Bone Tomahawk)
+008 | Gobul (Azi Dahaka)
+009 | Gigginox (Shadow Saber)
+010 | Barioth (Icicle Spike)
+011 | Barroth (Carapace Mace)
+012 | Lagiacrus
+013 | Gigginox (Blood Tabar) 
+014 | Jhen Kodachi
+015 | Uragaan
+016 | Rathalos (Djinn)
+017 | Chak Chak
+018 | Ceadus (Sea Striker)
+019 | Tusk Gear
+020 | Lagi 2 (Storm Sword/Takemikazuchi)
+021 | Baggi (Hypnos Knife)
+022 | Rusted 
+023 | Eternal Strife
+024 | Alatreon
+025 | Ludroth 2 (Royal Claw)
+026 | Divine Exodus 
+027 | Secta Nulo
+028 | Wroggi
+029 | Nargacuga
+030 | Zinogre
+031 | Duramboros
+032 | S.Barioth
+033 | Plesioth
+034 | Brachy
+035 | Miralis
+036 | Gigginox 2 (Hellt Epee)
+037 | Gobul 2 (Co Dolgan)
+038 | Ivory Lagiacrus
+039 | Barioth 2 (Nardebosche+)
+040 | Barioth 3 (Grey Brume)
+041 | Lucent Nargacuga
+042 | Stygian Zinogre
+043 | Qurupeco 2 (Qurupecos Flight)
+044 | Abyssal Lagiacrus
+045 | Brachy 2 (Demolition Cutter)
+046 | Hallowed Jhen (Iris Earthkiller)
+047 | Goldbeard Ceadus (Ark Striker)
+048 | Rathalos 2 (Corona)
+049 | Gold Rathian
+050 | Purple Ludroth 
+051 | Doomed Soul 
+052 | Odyssey Blade
+053 | unused collab wep?
+100 | Sanctioned Sword
+
+
 ### Hammer
+
 ID | Weapon
 --- | ---
 w02_01 | Iron Hammer
