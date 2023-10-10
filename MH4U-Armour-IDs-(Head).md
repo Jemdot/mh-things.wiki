@@ -2,9 +2,9 @@ Use control+F to search
 
 
 ### Head
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin>
+
+
+
 
 Armour | ID | M Model | F Model
 -- | -- | -- | --
