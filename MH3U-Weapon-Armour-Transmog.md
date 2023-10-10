@@ -37,7 +37,8 @@
 * You MUST mimic the file directory properly or it won't load in game.   
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/b1afd5dc-36a0-47b1-a001-a366c3ca1a4e)
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/ebae5fd1-101a-41ac-ab4e-e5a23dc9b044)
-* Thats it, you should be able to load your game now and see the changes applied. This doesn't use any texture replacements so will function with HD texture packs and the like. 
+* Thats it, you should be able to load your game now and see the changes applied. This doesn't use any texture replacements so will function with HD texture packs and the like.   
+![image](https://github.com/Jemdot/mh-things/assets/122663239/0c3e9af5-81ea-4bf1-9ab2-b43288544d7e)  
 
 
 
