@@ -3,7 +3,7 @@
 * romfs dump from MH3U. (Citra can dump it for you)
 * A hex editor of your choice. I like HxD, 010 works great too. (Photos will be of HxD if you want to follow along easier.)
 ---
-* First step is checking IDs. All IDs for 3U are on this page because they can't be checked via kiranico like other games. Weapons are [here](https://github.com/Jemdot/mh-things/wiki/MH3U-Armor-IDs) and armour is here.
+* First step is checking IDs. All IDs for 3U are on this page because they can't be checked via kiranico like other games. Armour is [here](https://github.com/Jemdot/mh-things/wiki/MH3U-Armor-IDs) and weapons are here.
 * Once you have the ID noted for both the base gear piece and the one you want to mog it to, we need to navigate to the proper folder to find the gear piece in our game dump. 
 * Weapon files will be in \dump\romfs\00040000000AE400\arc\weapon\mod\wXX. Weapon type ID can be found [here](https://github.com/Jemdot/mh-things/wiki/Weapon-IDs). 
 ![image](https://github.com/Jemdot/mh-things/assets/122663239/e42c863c-b755-4d76-879b-c4019b02bca8) 
