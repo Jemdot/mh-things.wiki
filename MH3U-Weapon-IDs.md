@@ -62,3 +62,29 @@ ID | Weapon
 100 | Lion's Bane (Event)
 101 | Anima Reaper 2? (Silver and Purple)
 102 | Fist GS (Eisenfaust)
+
+### Sword and Shield
+
+### Hammer
+
+### Lance
+
+### HBG
+
+### LBG 
+
+### Longsword
+
+### Switch Axe
+
+### Gunlance
+
+### Bow
+
+### Dual Blades 
+
+### Hunting Horn
+
+### Insect Glaive
+
+### Charge Blade
