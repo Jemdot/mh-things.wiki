@@ -1,50 +1,50 @@
 
-001 - leather 
-002 - chainmail
-003 - Jaggi bm
-004 - Jaggi gn
-005 - Baggi bm
-006 - Baggi gn
-007 - Loc Lac bm
-008 - Hunters bm 
-009 - Hunters gn 
-010 - Bone bm 
-011 - Bone gn 
-012 - arzuros ???
-013 - arzuros 2 ???
-014 - nibel bm
-015 - nibel gn
-016 - alloy bm
-017 - alloy gn 
-018 - ingot bm
-019 - ingot gn 
-020 - damascus bm 
-021 - damascus gn 
-022 - piscine 
-023 - rhenoplos bm
-024 - rhenoplos gn 
-025 - qurupeco bm 
-026 - qurupeco gn 
-027 - bnahabra bm 
-028 - ^ gn 
-029 - gobul bm
-030 - gobul gn 
-031 - barroth bm 
-032 - barroth gn
-033 - giggi bm 
-034 - giggi gn 
-035 - ian bm 
-036 - ian gn
-037 - strider ? 
-038 - strider ?
-039 - lagi bm
-040 - lagi gn
-041 - los bm
-042 - los gn 
-043 - blos bm
-044 - blos gn
-045 - barioth bm
-046 - barioth gn 
+001 | leather 
+002 | chainmail
+003 | Jaggi bm
+004 | Jaggi gn
+005 | Baggi bm
+006 | Baggi gn
+007 | Loc Lac bm
+008 | Hunters bm 
+009 | Hunters gn 
+010 | Bone bm 
+011 | Bone gn 
+012 | arzuros bm
+013 | arzuros gn
+014 | nibel bm
+015 | nibel gn
+016 | alloy bm
+017 | alloy gn 
+018 | ingot bm
+019 | ingot gn 
+020 | damascus bm 
+021 | damascus gn 
+022 | piscine 
+023 | rhenoplos bm
+024 | rhenoplos gn 
+025 | qurupeco bm 
+026 | qurupeco gn 
+027 | bnahabra bm 
+028 | bnahabra gn
+029 | gobul bm
+030 | gobul gn 
+031 | barroth bm 
+032 | barroth gn
+033 | giggi bm 
+034 | giggi gn 
+035 | rathian bm 
+036 | rathian gn
+037 | strider bm 
+038 | strider gn
+039 | lagi bm
+040 | lagi gn
+041 | los bm
+042 | los gn 
+043 | blos bm
+044 | blos gn
+045 | barioth bm
+046 | barioth gn 
 047 - ura bm
 048 - ura gn
 049 - ceadeus bm 
@@ -58,13 +58,13 @@
 057 - ala bm
 058 - ala gn
 059 - guild bard bm
-060 - ???
-061 - ???
-062 - bone s bm?
-063 - ??????? fucking hell
+060 - ?
+061 - ?
+062 - bone s bm
+063 - bone s gn
 064 - biker 
 065 - hellhunter 
-066 - ???
+066 - ?
 067 - jaggi mask 
 068 - plesi bm
 069 - plesi gn 
