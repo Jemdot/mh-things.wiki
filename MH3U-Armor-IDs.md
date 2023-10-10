@@ -1,4 +1,4 @@
-
+| - | - | 
 001 | leather 
 002 | chainmail
 003 | Jaggi 
