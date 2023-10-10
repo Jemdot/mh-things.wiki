@@ -74,8 +74,8 @@
 071 | Zinogre 
 072 | Nibelsnarf S 
 073 | Nibelsnarf S  
-074 | Duramboros  
-075 | Duramboros 
+074 | Duramboros (S)  
+075 | Duramboros (S)
 076 | Arzuros S 
 077 | Arzuros S 
 078 | Lagombi 
@@ -213,4 +213,4 @@
 210 | Brachydios Z
 211 | Plesioth Z
 212 | Plesioth Z
-213 | skull mask 
+213 | Skull Mask 
