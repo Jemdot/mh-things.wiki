@@ -1,5 +1,7 @@
-| - | - | 
-001 | leather 
+
+| ID | Armour |
+| ---- | ---- |
+001 | leather   
 002 | chainmail
 003 | Jaggi 
 004 | Jaggi 
@@ -211,4 +213,4 @@
 210 | brachy 
 211 | plesi z
 212 | plesi z
-213 | skull mask
+213 | skull mask 
