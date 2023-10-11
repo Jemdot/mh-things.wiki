@@ -245,6 +245,52 @@ w07_0101 | Tenebra (JP Event)
 
 ### Switch Axe
 
+ID | Weapon
+--- | ---
+1 | Bone Axe
+2 | Barroth
+3 | Agnaktor
+4 | Jhen Mohran
+5 | Rough Edge
+6 | Lagiacrus 1 (Bolt Axe)
+7 | Lagiacrus 2 (Volt Axe)
+8 | Barioth 1 (Amber Slash)
+9 | Ceadeus
+10 | Alatreon
+11 | Pirate J (Tri JP Event)
+12 | Volvidon
+13 | Zinogre
+14 | Duramboros
+15 | Arzuros
+16 | Nargacuga
+17 | Rathian
+18 | Qurupeco
+19 | Wild Axe
+20 | Diablos
+21 | C. Qurupeco
+22 | S. Barioth
+23 | B. Diablos
+24 | Grim Cat
+25 | Brachydios 1
+26 | Miralis
+27 | Deviljho
+28 | A. Lagiacrus
+29 | Plesioth
+30 | Uragaan
+31 | Ludroth
+32 | Savage Deviljho
+33 | R. Duramboros
+34 | L. Nargacuga
+35 | I. Lagiacrus 
+36 | Brachydios 2 (Demolition)
+37 | Barioth 2 (Galefrost)
+38 | S. Zinogre
+39 | P. Rathian & A. Rathalos (Azure Rose)
+40 | G. Agnaktor
+41 | Dragon's Roar but gold?
+100 | Sinister Saints (Event)
+101 | Dragon's Roar (Event, Blue)
+
 ### Gunlance
 
 ### Bow
