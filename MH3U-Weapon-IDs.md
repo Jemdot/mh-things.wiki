@@ -189,6 +189,58 @@ w02_0100 | Majestic Scepter
 
 ### Longsword
 
+ID | Weapon
+--- | ---
+w07_01 | Reaver "Cruelty" (Deviljho) 
+w07_02 | Wyvern Blade "Fire" (Rathian & Rathalos)
+w07_03 | Thunderclap (Lagiacrus)
+w07_04 | Ananta Boneblade (Great Baggi)
+w07_05 | Barbarian Blade
+w07_06 | Guan Dao (Jhen Mohran)
+w07_07 | Dark Claw (Alatreon) 
+w07_08 | Lightning Works (MH3 Event exclusive)
+w07_09 | Tessaiga (MH3 Event exclusive)
+w07_010 | Dancing Flames (Agnaktor)
+w07_011 | Hidden Saber (Nargacuga)
+w07_012 | Usurper's Boltslicer (Zinogre)
+w07_013 | Arzuros Naginata
+w07_014 | Wroggi Sword
+w07_015 | Bleeding Cross (Gigginox)
+w07_016 | Diapason (Uragaan)
+w07_017 | Drowning Shaft (Royal Ludroth)
+w07_018 | Enfeebling Glaive (Purple Ludroth)
+w07_019 | Crimson Cross (Baleful Gigginox)
+w07_020 | Chrome Mazurka (Steel Uragaan)
+w07_021 | Virnar Saber (Green Nargacuga)
+w07_022 | Mountain Reaper (Duramboros)
+w07_023 | Windeater
+w07_024 | Canine Katana (Great Jaggi)
+w07_025 | Rimeblade
+w07_026 | Iron Katana
+w07_027 | Hairtail Hairblade
+w07_028 | Dios Katana (Brachydios)
+w07_029 | Meggido Katana (Dire Miralis)
+w07_030 | Plesioth Splasher
+w07_031 | Nether Katana (Abyssal Lagiacrus)
+w07_032 | Soulbinder (Gobul)
+w07_033 | Heaven's Sunderer (Ivory Lagiacrus)
+w07_034 | Vampiric Edge (G-Rank Gigginox)
+w07_035 | Eclipse Saber (Lucent Nargacuga)
+w07_036 | Stygian Gula (Stygian Zinogre)
+w07_037 | Demolition Katana (G-Rank Brachydios)
+w07_038 | Verdant Splasher (Green Plesioth)
+w07_039 | Banished Blood) (G-Rank Baleful Gigginox)
+w07_040 | Wyvern Blade "Blaze" (Pink Rathian & Azure Rathalos)
+w07_041 | Snow Siren (Glacial Agnaktor)
+w07_042 | Grandfolly (Rust Duramboros)
+w07_043 | Edel's Ice
+w07_044 | Chainslaughter
+w07_045 | Wyvern Blade "Pale" (Silver Rathalos)
+w07_046 | Haou-Ken (JP Event)
+w07_047 | Starlight Gate (JP Event)
+w07_0100 | Rising Soul (Event)
+w07_0101 | Tenebra (JP Event)
+
 ### Switch Axe
 
 ### Gunlance
