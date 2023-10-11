@@ -340,6 +340,62 @@ ID | Weapon
 
 ### Dual Blades 
 
+ID | Weapon
+--- | ---
+1 | Nargacuga
+2 | Matched Slicers
+3 | Zinogre
+4 | Gigginox 1 (Bloodwings)
+5 | Agnaktor 1 (Flamestorm)
+6 | Lagombi
+7 | Diablos
+8 | B. Gigginox (Boltgeist)
+9 | G. Nargacuga
+11 | Ludroth
+12 | Deviljho
+13 | G. Jaggi
+14 | Nibelsnarf T-51
+15 | Plesioth 1 (Plesioth Cutlasses)
+16 | Sworn Rapiers
+17 | Hurricane
+18 | Dual Hatchets
+19 | Twin Chainsaws
+20 | Rathian & Rathalos
+21 | Goldian & Silverlos
+22 | Worn Blades
+23 | Enduring Schism
+24 | Brachydios 1
+25 | Miralis
+26 | Barioth
+27 | Lagiacrus 
+28 | Gobul
+29 | A. Lagiacrus
+30 | Ceadeus
+31 | Cha-Cha & Kayamba
+32 | Agnaktor 2 (Ignis Noire)
+33 | Plesioth 2 (Alluvion Slashers)
+34 | Brachydios 2 (Demolition)
+35 | S. Barioth
+36 | Agnaktor & Glacial
+37 | I. Lagiacrus
+38 | L. Nargacuga
+39 | Gigginox 2 (Grimgrim Wings)
+40 | Zinogre & Stygian
+41 | G. Plesioth 
+42 | Tornado Hatchets
+43 | Guild Knight Sabers
+44 | Golem's Saws
+45 | Insecticutters
+46 | Insectiscythes
+47 | Bone Scythes
+48 | Diablos & Black Blos
+49 | Knife & Fork DBs
+50 | Soup Ladle & Spatula
+51 | Pirate J (JP Event)
+52 | Attack on Titan DBs (JP Event)
+100 | Bushido (Event)
+
+
 ### Hunting Horn
 
 ### Insect Glaive
