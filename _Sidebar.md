@@ -16,6 +16,7 @@
 # MH3U
 * [Weapon & Armour Transmog](https://github.com/Jemdot/mh-things/wiki/MH3U-Weapon-Armour-Transmog)
 * [Armour IDs](https://github.com/Jemdot/mh-things/wiki/MH3U-Armor-IDs)
+* [Weapon IDs](https://github.com/Jemdot/mh-things/wiki/MH3U-Weapon-IDs)  
 
 # Other
 * [File Extensions](https://github.com/Jemdot/MHGU-Data/wiki/File-Extensions)
