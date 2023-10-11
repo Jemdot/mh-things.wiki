@@ -1,3 +1,7 @@
-hi  
+Hi
 
-click stuff on the right side
+Click stuff on the right side. 
+
+Some things may be incomplete or in progress
+
+Much thanks to Erai for helping with IDs.
