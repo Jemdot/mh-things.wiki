@@ -247,6 +247,49 @@ w07_0101 | Tenebra (JP Event)
 
 ### Bow
 
+ID | Weapon
+--- | ---
+001 | Narga
+002 | Diablos
+003 | B.Diablos
+004 | Zinogre
+005 | Type 64
+006 | Quropeco
+007 | Rathian
+008 | Barioth
+009 | Uragaan
+010 | Ludroth
+011 | Worldseers
+012 | Wroggi
+013 | Arko (W)
+014 | P.Ludroth
+015 | S.Barioth
+016 | G.Narga
+017 | Kelbi
+018 | Lagi
+019 | Miralis
+020 | Alatreon
+021 | Arca Raptora
+022 | G.Rathian
+023 | Bamboo
+026 | Brachy
+027 | A.Lagi
+028 | Ala Victoria
+029 | Wroggi 2 (Dirty Revolver)
+030 | P.Ludroth 2 (Amir al Bahr)
+031 | C.Quropeco
+032 | I.Lagi
+033 | S.Ura
+034 | S.Zin
+035 | L.Narga
+036 | Ark Diosa
+037 | Brachy 2 (Demolition Bow)
+038 | Hunters
+039 | Stoutbow
+040 | P.Rathian
+041 | Seahorse
+042 | Fish Skeleton 
+
 ### Dual Blades 
 
 ### Hunting Horn
