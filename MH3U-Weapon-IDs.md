@@ -1,3 +1,5 @@
+* IDs not all checked yet, in progress.
+
 ### Greatsword
 
 ID | Weapon
