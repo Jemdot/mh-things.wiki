@@ -188,6 +188,50 @@ w02_0100 | Majestic Scepter
 ### HBG
 
 ### LBG 
+ID | Weapon
+--- | ---
+001 | Cross Bowgun
+002 | Hunters Rifle
+003 | Royal Ludroth
+004 | Jaggi
+005 | Gobul
+006 | Rathalos
+007 | Barioth
+008 | Gigginox
+009 | Barroth
+010 | Deviljho
+011 | Gods Isle
+012 | Plesioth
+013 | Nargacuga 
+014 | Green Plesioth
+015 | Rathian
+016 | Gold/Silver Raths
+017 | Pink Rathian
+018 | Zinogre
+019 | Lagiacrus
+020 | Duramboros
+021 | Jade Barroth
+022 | Baleful Gigginox
+023 | Gigginox 2
+024 | Gourd Shot
+025 | Kettleblower
+026 | Baleful Gigginox 2
+027 | Jade Barroth 2
+028 | Sand Barioth 
+029 | Brachydios 2
+030 | Green Nargacuga
+031 | Lucent Nargacuga
+032 | Azure Rathalos
+033 | Ivory Lagiacrus
+034 | Zinogre 2
+035 | Stygian Zinogre
+036 | Rust Duramboros
+037 | Savage Deviljho
+038 | Brachydios 1
+039 | Gobul 2
+040 | Abyssal Lagiacrus 
+041 | Dire Miralis
+
 
 ### Longsword
 
