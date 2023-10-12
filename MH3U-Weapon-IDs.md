@@ -441,7 +441,3 @@ ID | Weapon
 
 
 ### Hunting Horn
-
-### Insect Glaive
-
-### Charge Blade
