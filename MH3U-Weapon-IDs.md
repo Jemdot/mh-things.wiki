@@ -185,6 +185,63 @@ w02_0100 | Majestic Scepter
 
 ### Lance
 
+ID | Weapon
+--- | ---
+1 | Iron Lance
+2 | Thane Lance
+3 | Rampart
+4 | Babel Spear
+5 | Bone Lance
+6 | Rhenoplos
+7 | Ludroth 1 (Ludroth Bone Spear)
+8 | Barioth 1 (Tusk Lance)
+9 | Gobul 1 (Gobulu Muruka)
+10 | Lagiacrus 1 (Acrus Lance)
+11 | Barroth
+12 | Agnaktor
+13 | Diablos
+14 | Gigginox 1 (Shadow Javelin)
+15 | Blue Crater
+16 | Lagiacrus 2 (Doris Spear)
+17 | Deviljho
+18 | Rusted Lance
+19 | Undertaker
+20 | Skyscraper
+21 | Alatreon
+22 | Ludroth 2 (Spiral Lance)
+23 | Brain Fox
+24 | Great Baggi
+25 | Shark Lance
+26 | Bullfango
+27 | Nargacuga
+28 | Rathalos
+29 | Zinogre
+30 | Duramboros
+31 | Purple Ludroth
+32 | Glacial Agnaktor
+33 | Plesioth 1 (Aqua Spear)
+34 | Plesioth 2 (Emerald Spear)
+35 | Drill Lance 
+37 | Longhorn Spear
+38 | Brachydios 1
+39 | Miralis
+40 | Ivory Lagiacrus
+41 | Gigginox 2 (Iron Noxnymph)
+42 | Gobul 2 (Gobulaluku Bosca)
+43 | Ceadeus
+44 | Azure Rathalos
+45 | Green Plesioth (Rockabye Spear)
+46 | Black Diablos
+47 | Rust Duramboros
+48 | Silver Rathalos
+49 | Barioth 2 (Shiera Stolrata)
+50 | Abyssal Lagiacrus
+51 | Lucent Nargacuga
+52 | Jade Barroth
+53 | Brachydios 2 (Demolition)
+54 | Stygian Zinogre
+100 | ML001: Baltzenger (Event)
+
 ### HBG
 
 ### LBG 
