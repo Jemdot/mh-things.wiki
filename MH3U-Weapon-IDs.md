@@ -394,6 +394,57 @@ ID | Weapon
 
 ### Gunlance
 
+1 | Nargacuga
+2 | Rathian
+3 | Zinogre
+4 | T-64
+5 | Jaggi
+6 | Iron Gunlance
+7 | Qurupeco
+8 | Agnaktor (Flamethrower)
+9 | Volvidon
+10 | Lagombi
+11 | Jhen Mohran
+12 | Crimson Qurupeco
+13 | Green Nargacuga
+14 | Gold Rathian
+15 | Glacial Agnaktor
+16 | Plesioth 1 (Marine Fisher)
+17 | Lagiacrus
+18 | Deviljho
+19 | Barroth 1 (Barroth Loader)
+20 | Miralis
+21 | Brachydios 1
+22 | Agnaktor 2 (Agna Vulcan)
+23 | Barroth 2 (Roscasludge)
+24 | Striker's Gunlance
+25 | Glacial Agnaktor
+26 | Stygian Zinogre
+27 | Lucent Nargacuga
+28 | Jade Barroth 1 (Vaskaclast)
+29 | Jade Barroth 2 (Roscaghast)
+30 | Abyssal Lagiacrus
+31 | Brachydios 2 (Demolition)
+32 | Ivory Lagiacrus
+33 | General's Arbalance
+34 | Plesioth 2 (Deep Blue Sea)
+35 | Rathalos 
+36 | Silver Rathalos
+37 | Ancient Gyrelance
+38 | Bone Gunlance
+39 | Worn Gunlance
+40 | Obelisk
+41 | Felyoshka
+42 | Cornpopper
+43 | Blazon but less colorful?
+44 | Blazon but less colorful? 2
+45 | Blazon but less colorful? 3
+46 | Lightning Blaze but black and gold?
+100 | Baron's Blazon
+101 | Marquis' Blazon
+102 | Duke's Blazon
+103 | Lightning Blaze (Blue)
+
 ### Bow
 
 ID | Weapon
