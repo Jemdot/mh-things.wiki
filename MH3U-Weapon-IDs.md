@@ -394,6 +394,8 @@ ID | Weapon
 
 ### Gunlance
 
+ID | Weapon
+--- | ---
 1 | Nargacuga
 2 | Rathian
 3 | Zinogre
